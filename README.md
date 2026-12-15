@@ -80,3 +80,12 @@ The class files are pushed to this repo after each topic. Run `git pull` to get 
 `<thread_id>` is the ID that `seed_planted_bug` prints. In the demo, sign in as `asha@example.com`: the seeded chat opens, and the **Inside memory** panel shows the saved messages, the checkpoints and the thread ID.
 
 Optional extras: `python -m memory3.restart_demo write`, then `python -m memory3.restart_demo read` in a new process (the chat survives a restart), and `python surge.py 10` with both copies running (10 of 10 on both lines).
+
+
+TO RUN this APP:
+===============
+Run below commands in 3 differen terminals:
+
+Terminal 1 : python api.py 8001
+Terminal 2 : python api.py 8001
+Terminal 3 : python -m streamlit run app.py
